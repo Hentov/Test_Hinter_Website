@@ -1,0 +1,88 @@
+#download{
+    box-sizing: border-box;
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 64px 20px 72px;
+    text-align: center;
+}
+
+#download > h2{
+    margin: 0 0 8px;
+    font-size: 2rem;
+    font-weight: 800;
+    color: #1F2937;
+}
+
+#download > p{
+    margin: 0 0 28px;
+    font-size: 1.1rem;
+    color: #4B5563;
+}
+
+.download-card{
+    padding: 28px;
+    background-color: white;
+    border: 1px solid #D1D5DB;
+    border-radius: 12px;
+    box-shadow: 0 10px 24px rgba(31, 41, 55, 0.08);
+}
+
+/* "Версия 0.1" */
+.download-card > p:first-child{
+    margin: 0 0 16px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #1F2937;
+}
+
+/* requirements list, without bullets */
+.download-card ul{
+    list-style: none;
+    margin: 0 0 24px;
+    padding: 0;
+    color: #4B5563;
+    line-height: 1.9;
+}
+
+.download-card li::before{
+    content: "✓  ";
+    color: #1E6FD9;
+    font-weight: 700;
+}
+
+/* the download link (when isReady is true) */
+.download-card a{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    padding: 0 32px;
+    border-radius: 40px;
+    background-color: #1E6FD9;
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.download-card a:hover{
+    background-color: #1557B0;
+    transform: scale(1.05);
+}
+
+/* "Очаквайте скоро" (when isReady is false) */
+.download-card > p:last-child{
+    display: inline-block;
+    margin: 0;
+    padding: 10px 24px;
+    border-radius: 40px;
+    background-color: #E8F0FC;
+    color: #1557B0;
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    #download > h2{
+        font-size: 1.6rem;
+    }
+}

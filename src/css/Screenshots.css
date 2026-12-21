@@ -1,0 +1,62 @@
+#screens{
+    box-sizing: border-box;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 64px 20px 72px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    scroll-margin-top: 70px;
+}
+
+#screens > h2{
+    grid-column: 1 / -1;
+    margin: 0;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 800;
+    color: #1F2937;
+}
+
+#screens figure{
+    margin: 0;
+}
+
+/* every picture gets the same frame, whatever its own size */
+#screens img{
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    padding: 12px;
+    background-color: white;
+    border: 1px solid #D1D5DB;
+    border-radius: 12px;
+    box-shadow: 0 10px 24px rgba(31, 41, 55, 0.10);
+    transition: transform 0.2s;
+}
+
+#screens img:hover{
+    transform: scale(1.02);
+}
+
+#screens figcaption{
+    margin-top: 12px;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1F2937;
+}
+
+/* phone: one picture per row */
+@media (max-width: 700px) {
+    #screens{
+        grid-template-columns: 1fr;
+        padding: 48px 20px;
+    }
+
+    #screens > h2{
+        font-size: 1.6rem;
+    }
+}
