@@ -4,7 +4,7 @@ const requierments = [
     "Интернет",
     "Ученичекса карта",
 ];
-const isReady=false;
+const isReady=true;
 
 function Download(){
     return (
@@ -17,7 +17,7 @@ function Download(){
 
                             {requierments.map((r) => <li key={r}>{r}</li>)}
                         </ul>
-                            {isReady ? (<a href="abv.bg">Изтегли за Windows</a>) : (<p>Очаквайте скоро</p>)}
+                            {isReady ? (<a href="https://github.com/Hentov/Test_Hinter_Website/releases/latest/download/TestHinter-Windows.zip">Изтегли за Windows</a>) : (<p>Очаквайте скоро</p>)}
                     </div>
         </section>
 

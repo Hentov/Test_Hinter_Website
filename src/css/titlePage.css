@@ -22,10 +22,9 @@ header{
 }
 
 .Logo_img{
-    width: 44px;
-    height: 44px;
-    border-radius: 8px;
-    object-fit: cover;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
 }
 
 .Download_btn{
